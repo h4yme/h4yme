@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/banner-light.svg">
-    <img src="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/banner-dark.svg" alt="Jaimes Aldrich Manicar, Full Stack Engineer at CTRL" width="100%">
+    <img src="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/banner-dark.svg" alt="Jaimes Aldrich Manicar, Full Stack Engineer at Catsuki" width="100%">
   </picture>
 </a>
 
@@ -12,9 +12,9 @@
   <a href="mailto:manicar.jaimesaldrich.trecero@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/btn-email-light.svg"><img src="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/btn-email-dark.svg" alt="Email" height="64"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/whoami-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/whoami-light.svg"><img src="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/whoami-dark.svg" alt="I build and ship production web applications end to end, from database design to deployment. Currently a full stack engineer at CTRL, based in Quezon City, Philippines." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/whoami-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/whoami-light.svg"><img src="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/whoami-dark.svg" alt="I build and ship production web applications end to end, from database design to deployment. Currently a full stack engineer at Catsuki, based in Quezon City, Philippines." width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/experience-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/experience-light.svg"><img src="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/experience-dark.svg" alt="Experience: Full Stack Engineer at CTRL, August 2026 to present. Software Developer Intern at Excellence Appliance Technologies, September 2025 to April 2026. Capstone Research Lead Developer at SYNERGY Conference, Quezon City University, August 2025 to April 2026, Best Research Paper." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/experience-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/experience-light.svg"><img src="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/experience-dark.svg" alt="Experience: Full Stack Engineer at Catsuki, August 2026 to present. Software Developer Intern at Excellence Appliance Technologies, September 2025 to April 2026. Capstone Research Lead Developer at SYNERGY Conference, Quezon City University, August 2025 to April 2026, Best Research Paper." width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/rule-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/rule-work-light.svg"><img src="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/rule-work-dark.svg" alt="Selected work" width="100%"></picture>
 
